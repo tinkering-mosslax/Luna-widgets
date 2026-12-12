@@ -14,6 +14,21 @@ for tasks, tabs, and reminders.
 3. Choose **To-do list → Add**. If you already have an older version, choose
    **Update** instead. Your saved lists stay in place.
 
+## Matchday
+
+[Download `matchday.lunawidget`](https://github.com/tinkering-mosslax/Luna-widgets/releases/download/matchday-v57/matchday.lunawidget)
+for live football scores, fixtures, tables, news and goal alerts. Needs
+[Luna v0.1.10 or newer](https://github.com/tinkering-mosslax/Luna/releases/latest).
+
+1. Save the file to your Windows Downloads folder. No unzipping needed.
+2. In Luna, open **Settings → Bubbles → Add a bubble**.
+3. Choose **Matchday → Allow and Add**. This lets it contact ESPN and keep scores
+   current while Luna runs. If you already have Matchday, choose **Update** instead.
+   Your follows and league choices stay in place.
+
+Fixtures show within a few seconds of adding it. Club badges and full seasons fill
+in over the first few minutes.
+
 ## Music bubbles
 
 YouTube Music and Spotify don't need widget downloads. Add them directly from
