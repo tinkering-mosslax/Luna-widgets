@@ -1,37 +1,44 @@
 # Luna Widgets
 
 Standalone widget downloads for [Luna](https://github.com/tinkering-mosslax/Luna).
-You'll need [Luna v0.1.7 or newer](https://github.com/tinkering-mosslax/Luna/releases/latest)
-to install `.lunawidget` files from Downloads.
+
+| Widget | Download | Needs |
+|---|---|---|
+| [To-do list](#to-do-list) | [`todo.lunawidget`](https://github.com/tinkering-mosslax/Luna-widgets/releases/download/todo-v16/todo.lunawidget) (v16) | Luna v0.1.7 or newer |
+| [YouTube Music](#youtube-music) | [`youtube-music.lunawidget`](https://github.com/tinkering-mosslax/Luna-widgets/releases/download/youtube-music-v11/youtube-music.lunawidget) (v11) | Luna v0.2.1 or newer |
+| [Matchday](#matchday) | [`matchday.lunawidget`](https://github.com/tinkering-mosslax/Luna-widgets/releases/download/matchday-v57/matchday.lunawidget) (v57) | Luna v0.1.10 or newer |
+
+## Installing one
+
+1. Save the file to your Windows Downloads folder. No unzipping needed.
+2. In [Luna v0.2.1 or newer](https://github.com/tinkering-mosslax/Luna/releases/latest), click
+   the dotted **+** beside Luna and open **Widget Library**. (In older Lunas: **Settings →
+   Bubbles → Add a bubble**.)
+3. Choose the widget and add it. If it asks to use a website or to keep working while Luna
+   runs, the button says **Allow and add**.
+
+If you already have an older version, choose **Update** instead. Your lists and settings stay
+in place.
 
 ## To-do list
 
-[Download `todo.lunawidget`](https://github.com/tinkering-mosslax/Luna-widgets/releases/download/todo-v15/todo.lunawidget)
-for tasks, tabs, and reminders.
+Tasks, tabs and reminders, kept in a plain Markdown file. With Luna v0.2.1, allow it to keep
+working and it says **Due** over Luna's head even while the list is closed. It contacts no
+websites.
 
-1. Save the file to your Windows Downloads folder. No unzipping needed.
-2. In Luna, open **Settings → Bubbles → Add a bubble**.
-3. Choose **To-do list → Add**. If you already have an older version, choose
-   **Update** instead. Your saved lists stay in place.
+## YouTube Music
+
+What's playing on a turning record, search, and controls. You sign in on YouTube Music's own
+page, in Luna's own browser window; **Allow** lets the widget work with that page. Up to Luna
+v0.1.14 this was built in: after updating Luna, install this and your Music bubble is
+connected again. It's unofficial, not made or endorsed by Google or YouTube.
 
 ## Matchday
 
-[Download `matchday.lunawidget`](https://github.com/tinkering-mosslax/Luna-widgets/releases/download/matchday-v57/matchday.lunawidget)
-for live football scores, fixtures, tables, news and goal alerts. Needs
-[Luna v0.1.10 or newer](https://github.com/tinkering-mosslax/Luna/releases/latest).
+Live football scores, fixtures, tables, news and goal alerts. **Allow** lets it contact ESPN and
+keep scores current while Luna runs. Fixtures show within a few seconds of adding it. Club
+badges and full seasons fill in over the first few minutes.
 
-1. Save the file to your Windows Downloads folder. No unzipping needed.
-2. In Luna, open **Settings → Bubbles → Add a bubble**.
-3. Choose **Matchday → Allow and Add**. This lets it contact ESPN and keep scores
-   current while Luna runs. If you already have Matchday, choose **Update** instead.
-   Your follows and league choices stay in place.
+## Spotify and other sites
 
-Fixtures show within a few seconds of adding it. Club badges and full seasons fill
-in over the first few minutes.
-
-## Music bubbles
-
-YouTube Music and Spotify don't need widget downloads. Add them directly from
-[Settings → Bubbles](https://github.com/tinkering-mosslax/Luna#bubbles):
-YouTube Music uses Luna's built-in player; Spotify opens in your browser or its
-desktop app.
+These don't need a widget: click the dotted **+** and choose **Add Website…** or **Add App…**.
